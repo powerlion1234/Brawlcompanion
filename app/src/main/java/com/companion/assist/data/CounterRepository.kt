@@ -1,53 +1,53 @@
 package com.companion.assist.data
 
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.withContext
-import org.json.JSONObject
-import java.net.HttpURLConnection
-import java.net.URL
+import android.content.Context
 
-data class CounterPick(val brawler: String, val score: Int, val reason: String)
-data class CounterResult(val picks: List<CounterPick>, val source: String)
+data class CounterPick(
+    val brawler: String,
+    val score: Int,
+    val reason: String,
+    val modes: List<String>,
+    val maps: List<String>,
+    val modeVerified: Boolean,
+    val mapVerified: Boolean
+)
 
-class CounterRepository {
-    suspend fun recommend(opponent: String, map: String, mode: String, remoteUrl: String): CounterResult =
-        withContext(Dispatchers.IO) {
-            require(opponent.isNotBlank()) { "Bitte einen gegnerischen Brawler eingeben." }
-            val json = if (remoteUrl.isNotBlank()) {
-                try {
-                    val c = URL(remoteUrl).openConnection() as HttpURLConnection
-                    c.connectTimeout = 9000
-                    c.readTimeout = 12000
-                    try { c.inputStream.bufferedReader().use { it.readText() } } finally { c.disconnect() }
-                } catch (_: Exception) { null }
-            } else null
+data class CounterResult(val picks: List<CounterPick>, val notes: List<String>)
 
-            if (json == null) return@withContext CounterResult(emptyList(), "Keine Online-Daten verfügbar")
-            val root = JSONObject(json)
-            val rows = root.optJSONArray("matchups") ?: return@withContext CounterResult(emptyList(), "Datenformat ungültig")
-            val picks = mutableListOf<CounterPick>()
-            for (i in 0 until rows.length()) {
-                val row = rows.optJSONObject(i) ?: continue
-                if (!row.optString("opponent").equals(opponent.trim(), true)) continue
-                val counters = row.optJSONArray("counters") ?: continue
-                for (j in 0 until counters.length()) {
-                    val item = counters.optJSONObject(j) ?: continue
-                    val modes = item.optJSONArray("modes")
-                    val maps = item.optJSONArray("maps")
-                    val modeMatch = modes == null || modes.length() == 0 || containsIgnoreCase(modes, mode)
-                    val mapMatch = maps == null || maps.length() == 0 || containsIgnoreCase(maps, map)
-                    val base = item.optInt("score", 50).coerceIn(0, 100)
-                    val score = (base + (if (modeMatch && mode.isNotBlank()) 5 else 0) +
-                        (if (mapMatch && map.isNotBlank()) 5 else 0)).coerceAtMost(100)
-                    picks += CounterPick(item.optString("brawler", "Unbekannt"), score, item.optString("reason", "Matchup-Datenbank"))
-                }
-            }
-            CounterResult(picks.sortedByDescending { it.score }.take(5), "Online-Matchup-Datenbank")
+class CounterRepository(context: Context) {
+    private val source = MatchupSource(context.applicationContext)
+
+    suspend fun load(remoteUrl: String): LoadedDb = source.load(remoteUrl)
+
+    fun recommend(db: MatchupDb, opponent: String, map: String, mode: String): CounterResult {
+        val name = opponent.trim()
+        if (name.isEmpty()) return CounterResult(emptyList(), listOf("Bitte einen gegnerischen Brawler eingeben."))
+        val matchup = db.find(name)
+            ?: return CounterResult(emptyList(), listOf("\"$name\" ist nicht in der Datenbank."))
+        val wantMode = mode.trim()
+        val wantMap = map.trim()
+        val mapActive = wantMap.isNotEmpty() && db.hasMapData
+        val notes = mutableListOf<String>()
+        if (wantMap.isNotEmpty() && !db.hasMapData) {
+            notes += "Die Datenbank enthält keine Map-Daten – die Map wird nicht berücksichtigt."
         }
-
-    private fun containsIgnoreCase(array: org.json.JSONArray, value: String): Boolean {
-        if (value.isBlank()) return true
-        for (i in 0 until array.length()) if (array.optString(i).equals(value, true)) return true
-        return false
+        var hidden = 0
+        val picks = matchup.counters.mapNotNull { c ->
+            val modeOk = wantMode.isEmpty() || c.modes.isEmpty() || c.modes.any { it.equals(wantMode, true) }
+            val mapOk = !mapActive || c.maps.isEmpty() || c.maps.any { it.equals(wantMap, true) }
+            if (!modeOk || !mapOk) {
+                hidden++
+                null
+            } else {
+                CounterPick(
+                    brawler = c.brawler, score = c.score, reason = c.reason, modes = c.modes, maps = c.maps,
+                    modeVerified = wantMode.isNotEmpty() && c.modes.isNotEmpty(),
+                    mapVerified = mapActive && c.maps.isNotEmpty()
+                )
+            }
+        }.sortedWith(compareByDescending<CounterPick> { it.score }.thenBy { it.brawler })
+        if (hidden > 0) notes += "$hidden Konter wegen Modus/Map ausgeblendet."
+        if (picks.isEmpty()) notes += "Keine Konter für diese Kombination gefunden."
+        return CounterResult(picks, notes)
     }
 }

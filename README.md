@@ -4,7 +4,7 @@ Eigenständige Android-Companion-App. Sie liest oder verändert keine Spieldatei
 
 ## Funktionen
 - Compose-Oberfläche mit Navigation für Übersicht, Konter, Events, Statistik, Musik und Einstellungen.
-- Konter-Finder lädt eine vom Nutzer konfigurierte HTTPS-JSON-Datenbank und gewichtet Treffer für Brawler, Map und Spielmodus.
+- Konter-Finder nutzt die mitgelieferte Offline-Datenbank (`assets/matchup.json`, 109 Brawler / 436 Konter) oder optional eine HTTPS-JSON-URL; ohne Internet oder bei Fehlern greift die lokale Datenbank. Filter nach Gegner, Spielmodus und (falls in den Daten vorhanden) Map; der Score wird unverändert angezeigt.
 - Battlelog-Synchronisierung über die offizielle Brawl-Stars-API mit Spieler-Tag und API-Schlüssel.
 - Hintergrund-Synchronisierung über WorkManager (mindestens 30-Minuten-Intervall; Android kann sie verzögern).
 - Event-Rotation über den offiziellen API-Endpunkt.
@@ -42,7 +42,7 @@ Schema:
   ]
 }
 ```
-`modes` und `maps` dürfen fehlen oder leere Arrays sein, wenn der Eintrag unabhängig davon gilt. `score` ist ein redaktioneller Basiswert von 0 bis 100. Map- und Modus-Treffer erhalten in dieser MVP-Engine einen kleinen Bonus. Pflege die Werte anhand nachvollziehbarer Matchup-Tests und aktualisiere die Datei online.
+`modes` und `maps` dürfen fehlen oder leere Arrays sein, wenn der Eintrag unabhängig davon gilt. `score` ist ein redaktioneller Basiswert von 0 bis 100. Modus und Map dienen als Filter (leere Listen = keine Einschränkung); der Score wird nicht verändert. Pflege die Werte anhand nachvollziehbarer Matchup-Tests und aktualisiere die Datei online.
 
 ## Bauen in Termux
 Ein Android-SDK-Build direkt in Termux kann je nach Gerät/SDK-Setup schwierig sein. Am zuverlässigsten ist eine Ubuntu-Umgebung in `proot-distro`, in der JDK 17, Android SDK und Gradle eingerichtet sind.

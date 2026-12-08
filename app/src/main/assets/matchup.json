@@ -1,0 +1,5346 @@
+{
+  "schemaVersion": 1,
+  "matchups": [
+    {
+      "opponent": "8-Bit",
+      "counters": [
+        {
+          "brawler": "Piper",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Alli",
+      "counters": [
+        {
+          "brawler": "Gale",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gene",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Tara",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Amber",
+      "counters": [
+        {
+          "brawler": "Belle",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Angelo",
+      "counters": [
+        {
+          "brawler": "Nani",
+          "score": 88,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 84,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Pierce",
+          "score": 80,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 76,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Ash",
+      "counters": [
+        {
+          "brawler": "Griff",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Maisie",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Cordelius",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Barley",
+      "counters": [
+        {
+          "brawler": "Kenji",
+          "score": 88,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Stu",
+          "score": 84,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Melodie",
+          "score": 80,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mortis",
+          "score": 76,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Bea",
+      "counters": [
+        {
+          "brawler": "Pierce",
+          "score": 88,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 84,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 80,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 76,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Belle",
+      "counters": [
+        {
+          "brawler": "Piper",
+          "score": 88,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 84,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 80,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 76,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Berry",
+      "counters": [
+        {
+          "brawler": "Crow",
+          "score": 88,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 84,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 80,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 76,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Bibi",
+      "counters": [
+        {
+          "brawler": "Shelly",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Griff",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Bo",
+      "counters": [
+        {
+          "brawler": "Belle",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Bolt",
+      "counters": [
+        {
+          "brawler": "Colette",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Crow",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gene",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Bonnie",
+      "counters": [
+        {
+          "brawler": "Nani",
+          "score": 88,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 84,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Pierce",
+          "score": 80,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 76,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Brock",
+      "counters": [
+        {
+          "brawler": "Bea",
+          "score": 88,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 84,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 80,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 76,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Bull",
+      "counters": [
+        {
+          "brawler": "Maisie",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Cordelius",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Buster",
+      "counters": [
+        {
+          "brawler": "Cordelius",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Buzz",
+      "counters": [
+        {
+          "brawler": "Colette",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Byron",
+      "counters": [
+        {
+          "brawler": "Colette",
+          "score": 88,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 84,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 80,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 76,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Carl",
+      "counters": [
+        {
+          "brawler": "Brock",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Crow",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gene",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Charlie",
+      "counters": [
+        {
+          "brawler": "Brock",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Chester",
+      "counters": [
+        {
+          "brawler": "Crow",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gene",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Chuck",
+      "counters": [
+        {
+          "brawler": "Nani",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Pierce",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Clancy",
+      "counters": [
+        {
+          "brawler": "Bea",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Pierce",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Colette",
+      "counters": [
+        {
+          "brawler": "Pierce",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Colt",
+      "counters": [
+        {
+          "brawler": "Piper",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Cordelius",
+      "counters": [
+        {
+          "brawler": "Tara",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "R-T",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Cosmo",
+      "counters": [
+        {
+          "brawler": "Belle",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Crow",
+      "counters": [
+        {
+          "brawler": "Otis",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Tara",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "R-T",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Damian",
+      "counters": [
+        {
+          "brawler": "Griff",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Maisie",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Cordelius",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Darryl",
+      "counters": [
+        {
+          "brawler": "Otis",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Maisie",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Cordelius",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Doug",
+      "counters": [
+        {
+          "brawler": "Gene",
+          "score": 88,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "R-T",
+          "score": 84,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Crow",
+          "score": 80,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 76,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Draco",
+      "counters": [
+        {
+          "brawler": "Cordelius",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Dynamike",
+      "counters": [
+        {
+          "brawler": "Mortis",
+          "score": 88,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Edgar",
+          "score": 84,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Fang",
+          "score": 80,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mico",
+          "score": 76,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Edgar",
+      "counters": [
+        {
+          "brawler": "Gale",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gene",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Tara",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "El Primo",
+      "counters": [
+        {
+          "brawler": "Gale",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Griff",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Emz",
+      "counters": [
+        {
+          "brawler": "Brock",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Eve",
+      "counters": [
+        {
+          "brawler": "Crow",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gene",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Fang",
+      "counters": [
+        {
+          "brawler": "R-T",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Cordelius",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Finx",
+      "counters": [
+        {
+          "brawler": "Bea",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Pierce",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Frank",
+      "counters": [
+        {
+          "brawler": "Cordelius",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Gale",
+      "counters": [
+        {
+          "brawler": "Piper",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Gene",
+      "counters": [
+        {
+          "brawler": "Gale",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Gigi",
+      "counters": [
+        {
+          "brawler": "Belle",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Glowy",
+      "counters": [
+        {
+          "brawler": "Piper",
+          "score": 88,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 84,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 80,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gene",
+          "score": 76,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Gray",
+      "counters": [
+        {
+          "brawler": "Mandy",
+          "score": 88,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 84,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gene",
+          "score": 80,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "R-T",
+          "score": 76,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Griff",
+      "counters": [
+        {
+          "brawler": "Nani",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Pierce",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Grom",
+      "counters": [
+        {
+          "brawler": "Stu",
+          "score": 88,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Melodie",
+          "score": 84,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mortis",
+          "score": 80,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Edgar",
+          "score": 76,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Gus",
+      "counters": [
+        {
+          "brawler": "R-T",
+          "score": 88,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Crow",
+          "score": 84,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 80,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 76,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Hank",
+      "counters": [
+        {
+          "brawler": "Colette",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Jacky",
+      "counters": [
+        {
+          "brawler": "Shelly",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Griff",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Jae-yong",
+      "counters": [
+        {
+          "brawler": "Belle",
+          "score": 88,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 84,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 80,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 76,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Janet",
+      "counters": [
+        {
+          "brawler": "Brock",
+          "score": 88,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 84,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 80,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Pierce",
+          "score": 76,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Jessie",
+      "counters": [
+        {
+          "brawler": "Angelo",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Pierce",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Juju",
+      "counters": [
+        {
+          "brawler": "Kenji",
+          "score": 88,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Stu",
+          "score": 84,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Melodie",
+          "score": 80,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mortis",
+          "score": 76,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Kaze",
+      "counters": [
+        {
+          "brawler": "Surge",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Cordelius",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Kenji",
+      "counters": [
+        {
+          "brawler": "Cordelius",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gene",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Kit",
+      "counters": [
+        {
+          "brawler": "Crow",
+          "score": 88,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 84,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 80,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 76,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Larry & Lawrie",
+      "counters": [
+        {
+          "brawler": "Edgar",
+          "score": 88,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Fang",
+          "score": 84,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mico",
+          "score": 80,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Lily",
+          "score": 76,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Leon",
+      "counters": [
+        {
+          "brawler": "Gene",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Tara",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "R-T",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Lily",
+      "counters": [
+        {
+          "brawler": "Otis",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Tara",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "R-T",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Lola",
+      "counters": [
+        {
+          "brawler": "Crow",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gene",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Lou",
+      "counters": [
+        {
+          "brawler": "Nani",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Pierce",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Lumi",
+      "counters": [
+        {
+          "brawler": "Bea",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Pierce",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Maisie",
+      "counters": [
+        {
+          "brawler": "Gale",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Mandy",
+      "counters": [
+        {
+          "brawler": "Angelo",
+          "score": 88,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 84,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 80,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 76,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Max",
+      "counters": [
+        {
+          "brawler": "Colette",
+          "score": 88,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 84,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 80,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 76,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Meeple",
+      "counters": [
+        {
+          "brawler": "Belle",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Meg",
+      "counters": [
+        {
+          "brawler": "Surge",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Griff",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Maisie",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Melodie",
+      "counters": [
+        {
+          "brawler": "Tara",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "R-T",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Cordelius",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Mico",
+      "counters": [
+        {
+          "brawler": "R-T",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Cordelius",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Mina",
+      "counters": [
+        {
+          "brawler": "Otis",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Moe",
+      "counters": [
+        {
+          "brawler": "Pierce",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Mortis",
+      "counters": [
+        {
+          "brawler": "Shelly",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gene",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Mr. P",
+      "counters": [
+        {
+          "brawler": "Mandy",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Najia",
+      "counters": [
+        {
+          "brawler": "Belle",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Nani",
+      "counters": [
+        {
+          "brawler": "Pierce",
+          "score": 88,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 84,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 80,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 76,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Nita",
+      "counters": [
+        {
+          "brawler": "Crow",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gene",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Nori",
+      "counters": [
+        {
+          "brawler": "Gene",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Ollie",
+      "counters": [
+        {
+          "brawler": "Maisie",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Cordelius",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Otis",
+      "counters": [
+        {
+          "brawler": "Pierce",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Pam",
+      "counters": [
+        {
+          "brawler": "Crow",
+          "score": 88,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 84,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 80,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 76,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Pearl",
+      "counters": [
+        {
+          "brawler": "Belle",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Crow",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Penny",
+      "counters": [
+        {
+          "brawler": "Belle",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Pierce",
+      "counters": [
+        {
+          "brawler": "Bea",
+          "score": 88,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 84,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 80,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 76,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Piper",
+      "counters": [
+        {
+          "brawler": "Angelo",
+          "score": 88,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 84,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 80,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 76,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Poco",
+      "counters": [
+        {
+          "brawler": "Brock",
+          "score": 88,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gene",
+          "score": 84,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "R-T",
+          "score": 80,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Crow",
+          "score": 76,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "R-T",
+      "counters": [
+        {
+          "brawler": "Pierce",
+          "score": 88,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 84,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 80,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 76,
+          "reason": "Kann den Gegner durch Deckung, Kontrolle oder schnellen Engage aus seiner bevorzugten Distanz zwingen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Wipeout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Rico",
+      "counters": [
+        {
+          "brawler": "Gale",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Rosa",
+      "counters": [
+        {
+          "brawler": "Colette",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Ruffs",
+      "counters": [
+        {
+          "brawler": "Colette",
+          "score": 88,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 84,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 80,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 76,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Sam",
+      "counters": [
+        {
+          "brawler": "Gale",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Griff",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Sandy",
+      "counters": [
+        {
+          "brawler": "Brock",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Shade",
+      "counters": [
+        {
+          "brawler": "Tara",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "R-T",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Cordelius",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Shelly",
+      "counters": [
+        {
+          "brawler": "Gene",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Otis",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Sirius",
+      "counters": [
+        {
+          "brawler": "Surge",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Cordelius",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Spike",
+      "counters": [
+        {
+          "brawler": "Gale",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Sprout",
+      "counters": [
+        {
+          "brawler": "Mortis",
+          "score": 88,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Edgar",
+          "score": 84,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Fang",
+          "score": 80,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mico",
+          "score": 76,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Squeak",
+      "counters": [
+        {
+          "brawler": "Mandy",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Belle",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Starr Nova",
+      "counters": [
+        {
+          "brawler": "Belle",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Stu",
+      "counters": [
+        {
+          "brawler": "Otis",
+          "score": 88,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Tara",
+          "score": 84,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "R-T",
+          "score": 80,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 76,
+          "reason": "Kann den Anlauf stoppen, den Sprung überleben oder den Assassinen mit Kontrolle auf Abstand halten.",
+          "modes": [
+            "Brawl Ball",
+            "Knockout",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Surge",
+      "counters": [
+        {
+          "brawler": "Angelo",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Pierce",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Tara",
+      "counters": [
+        {
+          "brawler": "Nani",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Pierce",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Thunder Frogs",
+      "counters": [
+        {
+          "brawler": "Bea",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Pierce",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Tick",
+      "counters": [
+        {
+          "brawler": "Melodie",
+          "score": 88,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mortis",
+          "score": 84,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Edgar",
+          "score": 80,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Fang",
+          "score": 76,
+          "reason": "Kann die Distanz schnell schließen und Artillerie unter Druck setzen, bevor sie sicher Schaden verursacht.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Trunk",
+      "counters": [
+        {
+          "brawler": "Colette",
+          "score": 88,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Shelly",
+          "score": 84,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Gale",
+          "score": 80,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Surge",
+          "score": 76,
+          "reason": "Verfügt über Reichweite, Tank-Schaden oder Zurückstoßeffekte und kann den Nahkampfansatz bestrafen.",
+          "modes": [
+            "Brawl Ball",
+            "Hot Zone",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Vince",
+      "counters": [
+        {
+          "brawler": "Belle",
+          "score": 88,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 84,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Colette",
+          "score": 80,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Crow",
+          "score": 76,
+          "reason": "Bietet Reichweite, Burst-Schaden oder Kontrolle und kann so den direkten Schlagabtausch gewinnen.",
+          "modes": [
+            "Knockout",
+            "Bounty",
+            "Gem Grab"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Wendy",
+      "counters": [
+        {
+          "brawler": "Belle",
+          "score": 88,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Piper",
+          "score": 84,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Mandy",
+          "score": 80,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Brock",
+          "score": 76,
+          "reason": "Kann den Support fokussieren, Heilung durch konstanten Druck entwerten oder seine Positionierung bestrafen.",
+          "modes": [
+            "Gem Grab",
+            "Hot Zone",
+            "Knockout"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Willow",
+      "counters": [
+        {
+          "brawler": "Brock",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Angelo",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    },
+    {
+      "opponent": "Ziggy",
+      "counters": [
+        {
+          "brawler": "Angelo",
+          "score": 88,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Nani",
+          "score": 84,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Bea",
+          "score": 80,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        },
+        {
+          "brawler": "Pierce",
+          "score": 76,
+          "reason": "Kann außerhalb der Kontrollzone Druck aufbauen und den Gegner aus sicherer Position heraus treffen.",
+          "modes": [
+            "Hot Zone",
+            "Gem Grab",
+            "Brawl Ball"
+          ],
+          "maps": []
+        }
+      ]
+    }
+  ]
+}

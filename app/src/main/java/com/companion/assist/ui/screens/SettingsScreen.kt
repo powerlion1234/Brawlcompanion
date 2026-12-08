@@ -26,7 +26,7 @@ fun SettingsScreen(
         Divider()
         Text("Online-Konterdatenbank", style = MaterialTheme.typography.titleMedium)
         OutlinedTextField(url, { url = it }, label = { Text("Direkte HTTPS-URL zur matchup.json") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
-        Text("JSON-Format siehe README. Die URL muss direkt JSON liefern, z. B. eine Raw-GitHub-Datei.", style = MaterialTheme.typography.bodySmall)
+        Text("Optional. Die URL muss direkt JSON liefern, z. B. eine Raw-GitHub-Datei. Ohne URL oder ohne Internet nutzt die App die mitgelieferte lokale Datenbank.", style = MaterialTheme.typography.bodySmall)
         Button(onClick = { onSave(tag, token, url) }, modifier = Modifier.fillMaxWidth()) { Text("Einstellungen speichern") }
         OutlinedButton(onClick = onReset, modifier = Modifier.fillMaxWidth()) { Text("Statistik zurücksetzen") }
         Text("Hinweis: Android/WorkManager kann Hintergrund-Synchronisierungen verzögern. Das Battlelog ist nicht live und kann selbst verzögert aktualisiert werden.", style = MaterialTheme.typography.bodySmall)
