@@ -1,13 +1,19 @@
 package com.companion.assist.ui.theme
-import androidx.compose.material3.MaterialTheme
+
 import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
-private val CompanionColors = darkColorScheme(
-    primary = NeonPurple, secondary = NeonCyan, background = Background,
-    surface = SurfaceGlass, onPrimary = Background, onSecondary = Background,
-    onBackground = TextPrimary, onSurface = TextPrimary
+import androidx.compose.ui.graphics.Color
+
+private val NeonScheme = darkColorScheme(
+    primary = Color(0xFF55E6D0),
+    secondary = Color(0xFF9B8CFF),
+    background = Color(0xFF090D16),
+    surface = Color(0xFF141B29),
+    surfaceVariant = Color(0xFF202A3A)
 )
+
 @Composable
-fun AssistTheme(content: @Composable () -> Unit) {
-    MaterialTheme(colorScheme = CompanionColors, content = content)
+fun CompanionTheme(content: @Composable () -> Unit) {
+    MaterialTheme(colorScheme = NeonScheme, content = content)
 }

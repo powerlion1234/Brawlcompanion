@@ -1,72 +1,58 @@
 package com.companion.assist.ui.screens
 
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.material3.Button
-import androidx.compose.material3.Card
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
-import androidx.compose.runtime.Composable
-import androidx.compose.runtime.collectAsState
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.setValue
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
-import com.companion.assist.data.local.CompanionDatabase
-import com.companion.assist.data.local.MatchupCounter
+import com.companion.assist.data.CounterRepository
+import com.companion.assist.data.CounterPick
 import kotlinx.coroutines.launch
-import java.util.Locale
 
 @Composable
-fun CounterScreen(modifier: Modifier = Modifier) {
-    val context = LocalContext.current
-    val dao = remember { CompanionDatabase.get(context).dao() }
-    val counters by dao.observeCounters().collectAsState(initial = emptyList())
+fun CounterScreen(counterUrl: String) {
     var opponent by remember { mutableStateOf("") }
-    var counter by remember { mutableStateOf("") }
-    var reason by remember { mutableStateOf("") }
-    var search by remember { mutableStateOf("") }
+    var map by remember { mutableStateOf("") }
+    var mode by remember { mutableStateOf("") }
+    var results by remember { mutableStateOf<List<CounterPick>>(emptyList()) }
+    var message by remember { mutableStateOf("Gegner-Brawler eingeben und Konter suchen.") }
+    var loading by remember { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
-    val filtered = counters.filter {
-        search.isBlank() || it.opponent.contains(search, true)
-    }
-    Column(modifier.fillMaxSize().padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Text("Deine Konter-Datenbank", style = MaterialTheme.typography.headlineSmall)
-        Text("Speichere Matchup-Erfahrungen. Vorschläge basieren auf deinen eigenen Einträgen, nicht auf erfundenen Live-Winrates.")
-        OutlinedTextField(search, { search = it }, label = { Text("Gegner suchen") }, modifier = Modifier.fillMaxWidth())
-        OutlinedTextField(opponent, { opponent = it }, label = { Text("Gegner-Brawler") }, modifier = Modifier.fillMaxWidth())
-        OutlinedTextField(counter, { counter = it }, label = { Text("Dein Konter-Pick") }, modifier = Modifier.fillMaxWidth())
-        OutlinedTextField(reason, { reason = it }, label = { Text("Warum funktioniert der Pick?") }, modifier = Modifier.fillMaxWidth())
+    val repo = remember { CounterRepository() }
+
+    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        OutlinedTextField(opponent, { opponent = it }, label = { Text("Gegnerischer Brawler") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
+        OutlinedTextField(map, { map = it }, label = { Text("Map (optional)") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
+        OutlinedTextField(mode, { mode = it }, label = { Text("Spielmodus (optional)") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
         Button(onClick = {
-            if (opponent.isNotBlank() && counter.isNotBlank()) {
-                scope.launch {
-                    dao.saveCounter(MatchupCounter(opponent = opponent.trim(), counter = counter.trim(), reason = reason.trim()))
-                }
-                opponent = ""; counter = ""; reason = ""
+            scope.launch {
+                loading = true
+                try {
+                    val result = repo.recommend(opponent, map, mode, counterUrl)
+                    results = result.picks
+                    message = if (result.picks.isEmpty()) "${result.source}: Für diesen Brawler wurden keine Einträge gefunden." else result.source
+                } catch (e: Exception) { message = e.message ?: "Fehler beim Suchen"; results = emptyList() }
+                loading = false
             }
-        }, modifier = Modifier.fillMaxWidth()) { Text("Konter speichern") }
-        Text("Passende gespeicherte Konter (${filtered.size})", style = MaterialTheme.typography.titleMedium)
+        }, enabled = !loading && opponent.isNotBlank(), modifier = Modifier.fillMaxWidth()) {
+            Text(if (loading) "Suche…" else "Konter finden")
+        }
+        Text(message, style = MaterialTheme.typography.bodySmall)
         LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            items(filtered, key = { it.id }) { item ->
-                Card {
-                    Column(Modifier.fillMaxWidth().padding(12.dp)) {
-                        Text("${item.opponent} → ${item.counter}", style = MaterialTheme.typography.titleMedium)
-                        if (item.reason.isNotBlank()) Text(item.reason)
-                        TextButton(onClick = { scope.launch { dao.deleteCounter(item.id) } }) { Text("Eintrag löschen") }
+            items(results) { pick ->
+                Card(Modifier.fillMaxWidth()) {
+                    Column(Modifier.padding(14.dp)) {
+                        Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
+                            Text(pick.brawler, style = MaterialTheme.typography.titleMedium)
+                            Text("${pick.score}/100", color = MaterialTheme.colorScheme.primary)
+                        }
+                        Text(pick.reason, style = MaterialTheme.typography.bodySmall)
                     }
                 }
             }
         }
+        if (counterUrl.isBlank()) Text("Online-Datenbank-URL fehlt. Trage sie in Einstellungen ein.", color = MaterialTheme.colorScheme.error)
     }
 }

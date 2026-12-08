@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "matchups": [
+    {
+      "opponent": "Beispiel-Gegner",
+      "counters": [
+        {
+          "brawler": "Beispiel-Konter",
+          "score": 80,
+          "reason": "Beispieldatensatz: durch geprüfte Matchup-Daten ersetzen.",
+          "modes": ["Beispielmodus"],
+          "maps": ["Beispielmap"]
+        }
+      ]
+    }
+  ]
+}

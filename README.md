@@ -1,57 +1,64 @@
-# Brawl Companion – Complete Project
+# Brawl Companion 2.0
 
-Eigenständige Android-Companion-App. Kein Eingriff in den Brawl-Stars-Spielclient, keine Speicher-/Datei-/Netzwerkmanipulation.
+Eigenständige Android-Companion-App. Sie liest oder verändert keine Spieldateien, keinen Spielspeicher und keine Spielnetzwerkpakete.
 
-## Enthalten
-- Compose-Dashboard und Navigation
-- Draft-Notizen (Room)
-- Eigene Konter-Datenbank mit Suchfunktion (Room)
-- Session-Tracker mit Summen und Verlauf (Room)
-- Android-Mediensteuerung über Media-Key-Ereignisse
-- Glassmorphism-Overlay mit WindowManager, Swipe öffnen/schließen
-- DataStore-Einstellungen: Transparenz und Cyan-/Lila-Akzent werden im Overlay angewendet; Haptik-Präferenz wird gespeichert
-- Overlay starten/stoppen und Berechtigungsseite
-- Brawler-/Map-/Gamemode-Stammdaten-Synchronisierung über BrawlAPI
-- Live-Event-Anzeige als eingebettete Brawlify-Webansicht
-- WorkManager-Synchronisierung bei Netzwerkverfügbarkeit
-- GitHub Actions Debug-APK-Build
+## Funktionen
+- Compose-Oberfläche mit Navigation für Übersicht, Konter, Events, Statistik, Musik und Einstellungen.
+- Konter-Finder lädt eine vom Nutzer konfigurierte HTTPS-JSON-Datenbank und gewichtet Treffer für Brawler, Map und Spielmodus.
+- Battlelog-Synchronisierung über die offizielle Brawl-Stars-API mit Spieler-Tag und API-Schlüssel.
+- Hintergrund-Synchronisierung über WorkManager (mindestens 30-Minuten-Intervall; Android kann sie verzögern).
+- Event-Rotation über den offiziellen API-Endpunkt.
+- Overlay-Seitenpanel über Android `SYSTEM_ALERT_WINDOW`.
+- Mediensteuerung über die aktive Android-Mediensitzung.
 
-## Datenquellen und Aktualität
-BrawlAPI (`https://api.brawlapi.com`) stellt statische JSON-Spieldaten bereit; insbesondere ist dessen `/v1/events`-Endpunkt laut Dokumentation nur ein leerer Platzhalter. Deshalb wird die Event-Rotation nicht fälschlich aus diesem Endpunkt geladen. Stattdessen zeigt die App `https://brawlify.com/events` in einer WebView an. Brawlify beschreibt dort aktive und kommende Events sowie statistische Pick-/Winrate-Auswertungen. Verfügbarkeit und Aktualisierungsfrequenz hängen vom Drittanbieter ab.
-Quellen: https://brawlapi.com/ und https://brawlify.com/events
+## Wichtige Grenzen
+- Das Battlelog ist nicht live. Ergebnisse erscheinen erst, wenn Supercells API sie bereitstellt; WorkManager garantiert keine exakte Ausführungszeit.
+- Automatisches Tracking erfasst nur Siege und Niederlagen, die neu im Battlelog erscheinen. Frühere Daten werden nicht rückwirkend importiert.
+- Die offizielle API benötigt einen API-Schlüssel. API-Zugang und Limits unterliegen Supercells Bedingungen.
+- Der Event-Endpunkt kann je nach API-Zugang/Antwortformat variieren. Die App zeigt einen Fehler an, statt Events zu erfinden.
+- Die Konterdatenbank ist bewusst konfigurierbar: Es gibt keine seriöse universelle Konterliste, die ohne gepflegte Matchup-Daten zuverlässig wäre. Die Beispiel-JSON ist nur ein Schema-Beispiel und keine echte Empfehlung.
+- Der API-Schlüssel wird in den privaten App-Einstellungen gespeichert, nicht in die Konterdatenbank hochgeladen. Die App implementiert keine zusätzliche Verschlüsselung der Preferences.
 
-## Konter-Empfehlungen – ehrliche Funktionsweise
-Die App enthält eine persönliche, lokal gespeicherte Konter-Datenbank: Du trägst Gegner, deinen bewährten Pick und den Grund ein. Anschließend kannst du Gegner suchen und passende eigene Einträge anzeigen. Es werden keine unbelegten universellen Konter oder erfundenen Live-Winrates angezeigt. Automatisch statistisch validierte Konter für jede Map/Mode-Kombination sind nicht Bestandteil dieser Ausgabe, weil dafür eine stabile, dokumentierte Datenquelle mit passenden Matchdaten benötigt wird.
+## Online-Konterdatenbank
+Lege eine `matchup.json` auf einem HTTPS-Host ab (z. B. als GitHub Raw-Datei) und trage die direkte URL in Einstellungen ein.
 
-## Adaptive Synchronisierung
-WorkManager prüft alle 6 Stunden, sofern Netzwerk verfügbar und Akku nicht im Niedrigstand ist. Android entscheidet über den genauen Ausführungszeitpunkt; das ist keine Echtzeitgarantie. Manuelle Synchronisierung ist in Einstellungen verfügbar. BrawlAPI-JSON wird in Room als letzter erfolgreicher Datenstand gespeichert.
-
-## GitHub Actions Build
-1. ZIP entpacken und in ein GitHub-Repository pushen.
-2. GitHub → Actions → Android APK Build öffnen.
-3. Den Workflow-Lauf öffnen und `brawl-companion-debug` unter Artifacts herunterladen.
-4. APK auf Android installieren.
-
-Workflow: JDK 17, Gradle 8.9, `./gradlew assembleDebug`. Der Wrapper wird im Workflow erzeugt.
-
-## Termux
-```bash
-pkg update
-pkg install git unzip
-unzip BrawlCompanion_Complete.zip
-cd BrawlCompanion_Complete
-git init
-git add .
-git commit -m "Add complete Brawl Companion project"
-git branch -M main
-git remote add origin https://github.com/DEIN-ACCOUNT/DEIN-REPO.git
-git push -u origin main
+Schema:
+```json
+{
+  "schemaVersion": 1,
+  "matchups": [
+    {
+      "opponent": "Shelly",
+      "counters": [
+        {
+          "brawler": "Piper",
+          "score": 82,
+          "reason": "Begründung für das Matchup",
+          "modes": ["Knockout"],
+          "maps": ["Open Field"]
+        }
+      ]
+    }
+  ]
+}
 ```
+`modes` und `maps` dürfen fehlen oder leere Arrays sein, wenn der Eintrag unabhängig davon gilt. `score` ist ein redaktioneller Basiswert von 0 bis 100. Map- und Modus-Treffer erhalten in dieser MVP-Engine einen kleinen Bonus. Pflege die Werte anhand nachvollziehbarer Matchup-Tests und aktualisiere die Datei online.
 
-## Overlay
-In der App über das Overlay-Symbol bzw. Einstellungen die Android-Berechtigung erteilen und das Overlay starten. Am Griff rechts nach links wischen; im Panel nach rechts wischen oder Schließen tippen. Overlay-Verhalten kann je nach Android-Hersteller und Systemnavigation variieren. Der Dienst ist in dieser Ausgabe kein Foreground Service und kann vom System beendet werden; für dauerhaftes Hintergrundverhalten ist ein gerätespezifischer Test und ggf. Foreground-Service-Anpassung nötig.
+## Bauen in Termux
+Ein Android-SDK-Build direkt in Termux kann je nach Gerät/SDK-Setup schwierig sein. Am zuverlässigsten ist eine Ubuntu-Umgebung in `proot-distro`, in der JDK 17, Android SDK und Gradle eingerichtet sind.
 
-## Hinweise
-Dies ist ein vollständiges Quellprojekt mit implementierten Kernfunktionen, aber keine auf realen Geräten verifizierte Release-APK. Die Live-Event-Webansicht benötigt Internet und die Website muss WebView unterstützen. Die Mediensteuerung hängt von der aktiven Player-App ab. Die Konter-Datenbank ist nutzergepflegt, kein automatisches Meta-Ranking. Bitte GitHub-Actions-Build prüfen und anschließend auf dem eigenen Gerät testen.
+1. ZIP entpacken.
+2. JDK 17, Android SDK Platform 35 und Build Tools 35 installieren und `ANDROID_HOME` setzen.
+3. Im Projektordner Gradle 8.9 oder kompatible Version installieren.
+4. Ausführen:
+   ```bash
+   gradle :app:assembleDebug
+   ```
+5. APK liegt danach unter `app/build/outputs/apk/debug/app-debug.apk`.
 
-Brawl Stars ist Eigentum von Supercell. Diese unabhängige Fan-Companion-App ist nicht mit Supercell verbunden oder von Supercell unterstützt. Keine geschützten Supercell-Grafiken oder Original-Audios sind enthalten.
+Dieses Archiv enthält absichtlich keinen Wrapper-JAR und keine vorgefertigte APK. Es wurde als Quellprojekt erstellt; ein tatsächlicher Android-Build muss in deiner Termux/SDK-Umgebung ausgeführt werden.
+
+## API-Verbindung
+- Spieler-Tag und API-Schlüssel in den App-Einstellungen eintragen.
+- API-Schlüssel nur über den offiziellen Supercell-Entwicklerzugang beziehen.
+- Keine Zugangsdaten in Git committen.

@@ -1,72 +1,34 @@
 package com.companion.assist.ui.screens
 
-import android.content.Intent
-import android.net.Uri
-import android.provider.Settings
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Button
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Slider
-import androidx.compose.material3.Switch
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.runtime.collectAsState
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
-import androidx.work.OneTimeWorkRequestBuilder
-import androidx.work.WorkManager
-import com.companion.assist.data.settings.SettingsStore
-import com.companion.assist.data.sync.BrawlSyncWorker
-import com.companion.assist.overlay.OverlayService
-import kotlinx.coroutines.launch
+import com.companion.assist.data.CompanionSettings
 
 @Composable
-fun SettingsScreen(modifier: Modifier = Modifier) {
-    val context = LocalContext.current
-    val store = remember { SettingsStore(context) }
-    val alpha by store.overlayAlphaFlow.collectAsState(initial = 0.94f)
-    val cyan by store.cyanAccentFlow.collectAsState(initial = true)
-    val haptics by store.hapticsFlow.collectAsState(initial = true)
-    val scope = rememberCoroutineScope()
-    Column(modifier.fillMaxSize().padding(20.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-        Text("Einstellungen", style = MaterialTheme.typography.headlineSmall)
-        Text("Design: Glassmorphism · Neon-Lila${if (cyan) " · Cyan" else ""}")
-        Text("Overlay-Transparenz: ${(alpha * 100).toInt()} %")
-        Slider(value = alpha, onValueChange = { value -> scope.launch { store.setOverlayAlpha(value) } }, valueRange = 0.55f..1f)
-        androidx.compose.foundation.layout.Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.SpaceBetween
-        ) {
-            Text("Cyan-Akzent")
-            Switch(checked = cyan, onCheckedChange = { value -> scope.launch { store.setCyanAccent(value) } })
-        }
-        androidx.compose.foundation.layout.Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.SpaceBetween
-        ) {
-            Text("Haptisches Feedback")
-            Switch(checked = haptics, onCheckedChange = { value -> scope.launch { store.setHaptics(value) } })
-        }
-        Button(onClick = {
-            context.startActivity(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:${context.packageName}")))
-        }, modifier = Modifier.fillMaxWidth()) { Text("Android-Overlay-Berechtigung") }
-        Button(onClick = {
-            context.startService(Intent(context, OverlayService::class.java))
-        }, modifier = Modifier.fillMaxWidth()) { Text("Overlay starten") }
-        Button(onClick = {
-            context.stopService(Intent(context, OverlayService::class.java))
-        }, modifier = Modifier.fillMaxWidth()) { Text("Overlay stoppen") }
-        Button(onClick = {
-            WorkManager.getInstance(context).enqueue(OneTimeWorkRequestBuilder<BrawlSyncWorker>().build())
-        }, modifier = Modifier.fillMaxWidth()) { Text("Daten jetzt synchronisieren") }
-        Text("Brawler-/Map-Stammdaten: BrawlAPI. Live-Events: Brawlify-Webansicht. Die Datenquellen sind Community-Angebote, nicht offiziell von Supercell.")
+fun SettingsScreen(
+    settings: CompanionSettings,
+    onSave: (String, String, String) -> Unit,
+    onReset: () -> Unit
+) {
+    var tag by remember(settings.playerTag) { mutableStateOf(settings.playerTag) }
+    var token by remember(settings.apiToken) { mutableStateOf(settings.apiToken) }
+    var url by remember(settings.counterUrl) { mutableStateOf(settings.counterUrl) }
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Text("Spielerprofil & Battlelog", style = MaterialTheme.typography.titleMedium)
+        OutlinedTextField(tag, { tag = it }, label = { Text("Spieler-Tag (ohne #)") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
+        OutlinedTextField(token, { token = it }, label = { Text("Offizieller Brawl-Stars-API-Schlüssel") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
+        Text("Der Schlüssel wird lokal in den privaten App-Einstellungen gespeichert. Teile ihn nicht mit anderen.", style = MaterialTheme.typography.bodySmall)
+        Divider()
+        Text("Online-Konterdatenbank", style = MaterialTheme.typography.titleMedium)
+        OutlinedTextField(url, { url = it }, label = { Text("Direkte HTTPS-URL zur matchup.json") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
+        Text("JSON-Format siehe README. Die URL muss direkt JSON liefern, z. B. eine Raw-GitHub-Datei.", style = MaterialTheme.typography.bodySmall)
+        Button(onClick = { onSave(tag, token, url) }, modifier = Modifier.fillMaxWidth()) { Text("Einstellungen speichern") }
+        OutlinedButton(onClick = onReset, modifier = Modifier.fillMaxWidth()) { Text("Statistik zurücksetzen") }
+        Text("Hinweis: Android/WorkManager kann Hintergrund-Synchronisierungen verzögern. Das Battlelog ist nicht live und kann selbst verzögert aktualisiert werden.", style = MaterialTheme.typography.bodySmall)
     }
 }

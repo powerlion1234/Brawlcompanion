@@ -8,30 +8,20 @@ import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.NetworkType
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
-import com.companion.assist.data.sync.BrawlSyncWorker
-import com.companion.assist.ui.navigation.AssistApp
-import com.companion.assist.ui.theme.AssistTheme
+import com.companion.assist.data.SyncWorker
+import com.companion.assist.ui.CompanionApp
+import com.companion.assist.ui.theme.CompanionTheme
 import java.util.concurrent.TimeUnit
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        scheduleAdaptiveSync()
-        setContent { AssistTheme { AssistApp() } }
-    }
-
-    private fun scheduleAdaptiveSync() {
-        val constraints = Constraints.Builder()
-            .setRequiredNetworkType(NetworkType.CONNECTED)
-            .setRequiresBatteryNotLow(true)
-            .build()
-        val request = PeriodicWorkRequestBuilder<BrawlSyncWorker>(6, TimeUnit.HOURS)
-            .setConstraints(constraints)
+        val request = PeriodicWorkRequestBuilder<SyncWorker>(30, TimeUnit.MINUTES)
+            .setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build())
             .build()
         WorkManager.getInstance(this).enqueueUniquePeriodicWork(
-            "brawl-companion-data-sync",
-            ExistingPeriodicWorkPolicy.KEEP,
-            request
+            "battlelog_sync", ExistingPeriodicWorkPolicy.KEEP, request
         )
+        setContent { CompanionTheme { CompanionApp() } }
     }
 }
