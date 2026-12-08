@@ -78,7 +78,7 @@ fun CompanionApp() {
                     Spacer(Modifier.height(8.dp))
                 }
                 when (page) {
-                    Page.HOME -> HomeScreen(settings, onNavigate = { page = it }, onSync = {
+                    Page.HOME -> HomeScreen(settings, onSync = {
                         scope.launch {
                             status = try {
                                 BattleLogSync(api, store).sync(settings).message
